@@ -1,13 +1,19 @@
 # Xudong · Minecraft 合作回放
 
-仅供获授权者读取，请保持仓库私有。用 `xudong-all.mcview.zip` 在 Nagi 中同时查看 10 局。单组包与合并包内容重复，按原始 Nagi ID 去重。
+仅供获授权者读取，请保持仓库私有。用 `xudong-all.mcview.zip` 在 Nagi 中同时查看 34 局。单组包与合并包内容重复，按原始 Nagi ID 去重。
 
 | 助手 × DeepSeek-Flash | 建成 | 放对 / 实放 | 精度 | 净贡献 | 未建成图纸 | 单组包 |
 |---|---:|---:|---:|---:|---|---|
 | Dual-Horizon A 结构预测 | 4/5 | 319/343 | 93.00% | +295 | mirror-188 | `xudong-dual-horizon-a-20261220.mcview.zip` |
 | CNN Mix · 阈值 0.85 | 4/5 | 296/338 | 87.57% | +254 | L2-038 | `xudong-cnn-mix-five.mcview.zip` |
+| Qwen3.5-0.8B 两阶段 SFT | 2/4 | 144/722 | 19.94% | -480 | L3-027, L2-038 | `xudong-qwen35-0.8b-two-stage-sft.mcview.zip` |
+| Qwen3.5-2B 两阶段 SFT | 1/4 | 142/803 | 17.68% | -553 | L3-012, L3-027, L2-038 | `xudong-qwen35-2b-two-stage-sft.mcview.zip` |
+| Qwen3.5-4B 两阶段 SFT | 1/4 | 137/964 | 14.21% | -689 | L3-002, L3-027, L2-038 | `xudong-qwen35-4b-two-stage-sft.mcview.zip` |
+| Qwen3.5-9B 两阶段 SFT | 1/4 | 218/754 | 28.91% | -382 | L3-012, L3-027, L2-038 | `xudong-qwen35-9b-two-stage-sft.mcview.zip` |
+| Qwen3.5-27B 两阶段 SFT | 4/4 | 186/529 | 35.16% | -157 | 无 | `xudong-qwen35-27b-two-stage-sft.mcview.zip` |
+| Qwen3.5-35B-A3B 两阶段 SFT | 3/4 | 160/874 | 18.31% | -524 | L2-038 | `xudong-qwen35-35b-a3b-two-stage-sft.mcview.zip` |
 
-每张图各一局，目标、开局方块、保留方块和双方初始位置逐图相同。保留未完工对局。在历史表中按图纸筛选即可对照。
+前两组使用同一套五图，目标、开局方块、保留方块和双方初始位置逐图相同。六组 Qwen3.5 均取四图主表（L3-002、L3-012、L3-027、L2-038），每个尺寸每图一局，共 24 局，完整建成 12 局。保留未完工对局。四图与五图的总分不宜直接比较，可在历史表中筛选共同图纸 L3-027 或 L2-038。
 
 ## 在 145 上拉取和校验
 
